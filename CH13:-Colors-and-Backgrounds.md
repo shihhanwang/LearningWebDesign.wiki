@@ -29,3 +29,33 @@ background-position: right 50px bottom 25px;
 ### background-attachment
 - values: scroll | fixed | local
 - `fixed` it stays where it's initially placed, and the text scrolls up over it
+
+### Gradients
+#### linear-gradient()
+- ex1.
+```
+background-image: linear-gradient(to bottom, purple, black); === linear-gradient(180deg, purple, black);
+```
+- ex2. (blue begins 50% along gradient line)
+```
+background-image: linear-gradient(54deg, red, orange, yellow, green, blue 50%);
+```
+
+#### radial-gradient()
+- shape: circle or ellipse
+```
+background-image: radial-gradient(circle, purple, black);
+```
+- size: provide 2 measurements (horizontal vertical)
+```
+background-image: radial-gradient(200px 80px, purple, black);
+```
+- position: **at** position
+```
+background-image: radial-gradient(farthest-side at right bottom, purple, black):
+```
+#### repeating-linear-gradient() & repeating-radial-gradient()
+```
+background: repeating-linear-gradient(45deg, lavender, lavender 12px, white 12px, white 24px);
+```
+
