@@ -38,3 +38,10 @@ border-radius: 1em 2em;
 border-radius: 60px / 40px;
 ```
 
+### collapsing margins
+
+- the top and bottom margins of neighboring elements collapse (only the largest value is used).
+
+### box-shadow
+- box-shadow: (inset) (to the right) (to the down) (blur) (spread) (color);
+- inset => make it look like the element is pressed into the screen.
