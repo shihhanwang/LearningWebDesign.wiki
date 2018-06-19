@@ -25,7 +25,7 @@ background-position: right; === background-position: right center;
 - background edge offsets, ex:
 ```
 background-position: right 50px bottom 25px;
-
+```
 ### background-attachment
 - values: scroll | fixed | local
 - `fixed` it stays where it's initially placed, and the text scrolls up over it
