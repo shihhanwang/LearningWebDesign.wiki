@@ -29,6 +29,8 @@ background-position: right 50px bottom 25px;
 ### background-attachment
 - values: scroll | fixed | local
 - `fixed` it stays where it's initially placed, and the text scrolls up over it
+### background
+- valuse: color image repeat attachment position clip origin size
 
 ### Gradients
 #### linear-gradient()
